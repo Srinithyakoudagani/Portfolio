@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Srinithya Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#020617;color:white;overflow-x:hidden;}
+
+nav{
+position:fixed;width:100%;top:0;
+display:flex;justify-content:space-between;
+padding:15px 50px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+nav h2{color:#38bdf8;}
+nav a{color:white;margin-left:20px;text-decoration:none;}
+nav a:hover{color:#38bdf8;}
+
+/* HERO FIXED */
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:flex-start;
+padding:0 80px;
+padding-top:80px;
+}
+
+.hero-content{
+max-width:600px;
+}
+
+.hero-content h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.typing{color:#38bdf8;font-size:22px;margin-top:10px;}
+
+.btn{
+margin-top:20px;padding:12px 25px;
+background:linear-gradient(45deg,#38bdf8,#6366f1);
+border-radius:8px;color:white;text-decoration:none;
+display:inline-block;
+transition:0.3s;
+}
+.btn:hover{transform:scale(1.05);}
+
+section{padding:80px 50px;}
+h2{text-align:center;color:#38bdf8;margin-bottom:40px;}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:20px;border-radius:15px;
+transition:0.4s;
+}
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #38bdf8;
+}
+
+.tags{text-align:center;}
+.tag{
+display:inline-block;
+padding:8px 15px;margin:5px;
+background:#1e293b;border-radius:20px;
+}
+
+input,textarea{
+width:100%;padding:10px;margin:10px 0;
+border:none;border-radius:8px;
+}
+
+footer{text-align:center;padding:20px;opacity:0.6;}
+
+@media(max-width:768px){
+.hero{flex-direction:column;text-align:center;justify-content:center;}
+.hero-content{max-width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h2>Srinithya</h2>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#internships">Internships</a>
+<a href="#achievements">Achievements</a>
+<a href="#certifications">Certifications</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>Hi, I'm Srinithya 👋</h1>
+    <div class="typing" id="typing"></div>
+
+    <a href="./Srinithya_Koudagani_Resume.pdf" download class="btn">
+      Download Resume
+    </a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" data-aos="fade-up">
+<h2>About Me</h2>
+<p style="text-align:center;max-width:700px;margin:auto;">
+Motivated Computer Science student specializing in AI & ML, passionate about building intelligent systems and solving real-world problems using machine learning and data-driven approaches.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" data-aos="fade-up">
+<h2>Skills</h2>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">C</span>
+<span class="tag">SQL</span>
+<span class="tag">HTML</span>
+<span class="tag">Machine Learning</span>
+<span class="tag">Deep Learning</span>
+<span class="tag">TensorFlow</span>
+<span class="tag">PyTorch</span>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" data-aos="fade-up">
+<h2>Education</h2>
+<div class="cards">
+<div class="card">
+<h3>B.Tech in Computer Science (AI & ML)</h3>
+<p>SR University, Warangal</p>
+<p>2023 – 2027</p>
+<p>CGPA: 8.9</p>
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" data-aos="fade-up">
+<h2>Projects</h2>
+<div class="cards">
+
+<div class="card">
+<h3>Predictive Maintenance</h3>
+<p>AIoT system using sensors and ML to detect anomalies and prevent failures.</p>
+</div>
+
+<div class="card">
+<h3>Hospital Recommendation</h3>
+<p>AI-based system to find top nearby hospitals using GPS and patient condition.</p>
+</div>
+
+<div class="card">
+<h3>Unity Game Development</h3>
+<p>Developed a 2D platformer puzzle game using Unity and C#.</p>
+</div>
+
+<div class="card">
+<h3>Star Classification</h3>
+<p>ML model to classify stars based on features and structure.</p>
+</div>
+
+</div>
+</section>
+
+<!-- INTERNSHIPS -->
+<section id="internships" data-aos="fade-up">
+<h2>Internships</h2>
+<div class="cards">
+
+<div class="card">
+<h3>AIoT Training – NIT Warangal</h3>
+<p>May 2025 – June 2025</p>
+<p>Worked on IoT systems, sensor integration & ML-based anomaly detection.</p>
+</div>
+
+<div class="card">
+<h3>AICTE Eduskills Internship</h3>
+<p>Hands-on experience in AI & ML applications.</p>
+</div>
+
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" data-aos="fade-up">
+<h2>Achievements</h2>
+<div class="cards">
+
+<div class="card">
+<p>🏆 Winner – TechStorm Hackathon 2025</p>
+</div>
+
+<div class="card">
+<p>📜 Patent: AI Driven Personal Healthcare System</p>
+</div>
+
+<div class="card">
+<p>🎯 Participated in Yntra, Pragathi & Mechovate Expos</p>
+</div>
+
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" data-aos="fade-up">
+<h2>Certifications</h2>
+<div class="cards">
+
+<div class="card">
+<p>Microsoft Certified: AI-900</p>
+</div>
+
+<div class="card">
+<p>AWS Academy: Cloud & Data Engineering</p>
+</div>
+
+<div class="card">
+<p>Cisco: Introduction to Networks</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" data-aos="fade-up">
+<h2>Contact</h2>
+<form>
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button class="btn">Send</button>
+</form>
+
+<div style="text-align:center;margin-top:20px;">
+<p>📧 srinithyakoudagani05@gmail.com</p>
+<p>🔗 linkedin.com/in/srinithya-koudagani</p>
+<p>💻 github.com/Srinithyakoudagani</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Srinithya</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init();
+
+const words=["AI/ML Engineer","Problem Solver"];
+let i=0,j=0,current="",del=false;
+
+function type(){
+current=words[i];
+document.getElementById("typing").textContent=current.substring(0,j);
+
+if(!del && j<current.length){j++;setTimeout(type,100);}
+else if(del && j>0){j--;setTimeout(type,50);}
+else{
+del=!del;
+if(!del)i=(i+1)%words.length;
+setTimeout(type,800);
+}
+}
+type();
+</script>
+
+</body>
+</html>
